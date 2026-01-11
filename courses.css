@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins";
+}
+body{
+    background: linear-gradient(135deg,#00b09b,#78ffd6);
+    height: 100vh;
+}
+img{
+    height: 200px;
+    width: 300px;
+    border-radius: 1rem;
+}
+h1{
+    margin-bottom: 60px;
+    color: black;
+    text-align: center;
+    font-size: 50px;
+}
+.courses{
+    /* margin-top: 50px; */
+    height: 400px;
+    width: 70vw;
+    margin: auto;
+    background-color:hsl(180deg 73.53% 13.33%) ;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding: 40px;
+    gap: 20px;
+    border-radius: 2rem;
+}
+.c{
+    height: 350px;
+    width:400px;
+    background-color: white;
+    text-align: center;
+    border-radius: 2rem;
+    padding: 10px;
+    transition: transform 0.2s ease;
+}
+.c:hover{
+    transform: translateY(-10px);
+}
+.c button{
+    border: none;
+    border-radius: 1rem;
+    padding: 10px;
+    color: hsl(0, 0%, 100%);
+    font-size: 1rem;
+    font-weight: bold;
+    margin-top: 20px;
+    background-color: blue;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    /* border: 2px solid white; */
+}
+
+button:hover{
+    transform: scale(1.1);
+}
